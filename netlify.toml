@@ -1,7 +1,7 @@
 # Global build settings
 [build]
   command = "npm run build" # Command to run your build process
-  publish = "dist"          # Directory containing your built site files
+  publish = "/"          # Directory containing your built site files
   functions = "netlify/functions" # Directory for Netlify Edge Functions or Serverless Functions
 
 # Environment variables for the build process
